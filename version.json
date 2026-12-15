@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-1.6.apk",
-  "sha256": "c2d5ee11cc11818202836c030ac6d72ab1fe7f31043a3cdde5463e2f507d6c88",
-  "notes": "Five new toys made to look at, in a new Bloom and glow group: Fireworks (a faster swipe makes a bigger burst), Ink Flow (real swirling fluid), Sand Plate (sand draws the pattern of each note), Marbling (bloom ink, comb it, print it) and Harmonograph (two pendulums draw a spiral for you). All have Kitten looks, notes in your key, and a gentler Calm mode."
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-1.7.apk",
+  "sha256": "2155019685e6e31a0ce3ffaf8ed4d58137521c8bc31398e0b51d40ae2fd876f9",
+  "notes": "A new Music section on the home screen that shows your key, with five new musical toys: Kalimba, Music Box, Wind Chimes, Beat Grid and Theremin. Stickman is smaller with rebuilt physics (joint limits, weight, momentum), spring pads, combos, flips and slow motion on big hits. Every toy was checked for haptics and smooth touch."
 }
