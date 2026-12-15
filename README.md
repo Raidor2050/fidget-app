@@ -6,6 +6,10 @@ a pop board, a cradle, gears, slicing, a snow globe, pens, music pads, a bouncy 
 Every toy has tuned haptics and sounds made in code. Settings has three themes (Neon, Kitten and
 Ocean), a musical key and scale that every toy's notes follow, Calm mode, reduced motion, and switches for sound and haptics.
 
+The home screen keeps your recent toys in a row, pinned favourites at the top and the rest
+grouped by type, with a Surprise me button in thumb reach. Each toy shows its gesture with a
+ghost finger the first time you open it, and every control works with TalkBack.
+
 No ads, no streaks, no accounts, no notifications.
 
 ## Updates
