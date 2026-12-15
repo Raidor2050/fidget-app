@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-1.2.apk",
-  "sha256": "40dd38fe26e0fbd58c2340915d132ef76ebcb15934592ed3060ad8028bcfde61",
-  "notes": "New home screen with recent toys, pins and groups, a Surprise me button in thumb reach, finger hints on first open, full TalkBack support, no skipped strings or teeth on fast swipes, and feedback that follows your speed."
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-1.3.apk",
+  "sha256": "0f4d78d56b764295b6192bc7517e4d12316ef38c6d8c7b67b261e1f95c2d6b78",
+  "notes": "New toy: Stickman, a floppy ragdoll to smack with six tools (grab, punch, bat, hammer, sword, bomb). He gets back up after every hit. Optional cartoon gore switch, off by default. Kitten and Calm get a plush buddy with soft tools."
 }

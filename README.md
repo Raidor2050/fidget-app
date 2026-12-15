@@ -1,8 +1,8 @@
 # The fidget app by Raiyan
 
-An Android fidget app with 22 small toys: strings, a zipper, bubble wrap, a click dial,
+An Android fidget app with 23 small toys: strings, a zipper, bubble wrap, a click dial,
 orbits, a switchboard, marbles, a spinner, ripples, jelly, a pinwheel, breathing, light trails,
-a pop board, a cradle, gears, slicing, a snow globe, pens, music pads, a bouncy ball and dice.
+a pop board, a cradle, gears, slicing, a snow globe, pens, music pads, a bouncy ball, dice and a stickman to smack around (with an optional cartoon gore switch).
 Every toy has tuned haptics and sounds made in code. Settings has three themes (Neon, Kitten and
 Ocean), a musical key and scale that every toy's notes follow, Calm mode, reduced motion, and switches for sound and haptics.
 
