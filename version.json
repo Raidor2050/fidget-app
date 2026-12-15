@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-1.3.apk",
-  "sha256": "0f4d78d56b764295b6192bc7517e4d12316ef38c6d8c7b67b261e1f95c2d6b78",
-  "notes": "New toy: Stickman, a floppy ragdoll to smack with six tools (grab, punch, bat, hammer, sword, bomb). He gets back up after every hit. Optional cartoon gore switch, off by default. Kitten and Calm get a plush buddy with soft tools."
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-1.4.apk",
+  "sha256": "1176e55cc9beeee981eddd818a1c762c3a395c94ad1e1a4523a8236f9d3c125c",
+  "notes": "Five new toys: Sand (pour, dig, tilt), Ice (crack and shatter), Foggy Window (wipe it clear), Dominoes (draw a run, tip one) and Soap Bubbles (blow and pop in key). Smoother motion: uses your screen's fastest refresh rate, and toys no longer make new objects while they animate."
 }
