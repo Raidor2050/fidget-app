@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-1.4.apk",
-  "sha256": "1176e55cc9beeee981eddd818a1c762c3a395c94ad1e1a4523a8236f9d3c125c",
-  "notes": "Five new toys: Sand (pour, dig, tilt), Ice (crack and shatter), Foggy Window (wipe it clear), Dominoes (draw a run, tip one) and Soap Bubbles (blow and pop in key). Smoother motion: uses your screen's fastest refresh rate, and toys no longer make new objects while they animate."
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-1.5.apk",
+  "sha256": "9ad6c4d3c9f78b68461517a7c6ea961e00104f0bbcbca60c12faaaeef3aa07e1",
+  "notes": "Five new toys: Keyboard (three switch feels and a music mode), Pedal Board (notched knobs, arpeggio and drone stomps), Stickers (peel and stick), Padlock (find the code by feel) and Tape Measure (pull out, let it snap back). Pins now work for every toy, and soap bubbles read slow drags more evenly."
 }
