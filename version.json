@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-1.5.apk",
-  "sha256": "9ad6c4d3c9f78b68461517a7c6ea961e00104f0bbcbca60c12faaaeef3aa07e1",
-  "notes": "Five new toys: Keyboard (three switch feels and a music mode), Pedal Board (notched knobs, arpeggio and drone stomps), Stickers (peel and stick), Padlock (find the code by feel) and Tape Measure (pull out, let it snap back). Pins now work for every toy, and soap bubbles read slow drags more evenly."
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-1.6.apk",
+  "sha256": "c2d5ee11cc11818202836c030ac6d72ab1fe7f31043a3cdde5463e2f507d6c88",
+  "notes": "Five new toys made to look at, in a new Bloom and glow group: Fireworks (a faster swipe makes a bigger burst), Ink Flow (real swirling fluid), Sand Plate (sand draws the pattern of each note), Marbling (bloom ink, comb it, print it) and Harmonograph (two pendulums draw a spiral for you). All have Kitten looks, notes in your key, and a gentler Calm mode."
 }
