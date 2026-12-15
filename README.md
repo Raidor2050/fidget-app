@@ -1,1 +1,20 @@
-# fidget-app
+# The fidget app by Raiyan
+
+An Android fidget app with 22 small toys: strings, a zipper, bubble wrap, a click dial,
+orbits, a switchboard, marbles, a spinner, ripples, jelly, a pinwheel, breathing, light trails,
+a pop board, a cradle, gears, slicing, a snow globe, pens, music pads, a bouncy ball and dice.
+Every toy has tuned haptics and sounds made in code. Settings has three themes (Neon, Kitten and
+Ocean), a musical key and scale that every toy's notes follow, Calm mode, reduced motion, and switches for sound and haptics.
+
+No ads, no streaks, no accounts, no notifications.
+
+## Updates
+
+The app checks this repository for updates (Settings > Updates). It reads `version.json`
+from the main branch and installs the APK it names, through Android's own installer, after
+checking the file's SHA-256. Only APKs inside this repository's `apk/` folder are accepted.
+
+## Files
+
+- `version.json`: the latest version, its APK and the APK's SHA-256
+- `apk/`: signed APKs
