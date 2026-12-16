@@ -1,6 +1,6 @@
 # The fidget app by Raiyan
 
-An Android fidget app with 80 small toys: strings, a zipper, bubble wrap, a click dial,
+An Android fidget app with 86 small toys: strings, a zipper, bubble wrap, a click dial,
 a switchboard, marbles, a spinner, jelly, breathing, a pop board, a cradle, slicing, a snow globe,
 pens, a bouncy ball, dice, a stickman to smack around (with an optional cartoon gore switch),
 ice to crack, dominoes, soap bubbles, a mechanical keyboard, a pedal board, peel-off stickers,
@@ -12,7 +12,8 @@ ring stacking, magnet tiles, a laser harp, a handpan, drawings that sing, slime 
 an abacus, popcorn, a chaos pendulum, a powder box, a kaleidoscope, velcro, pin art, a bead curtain,
 tuning forks, crumpled paper, constellations, honeycomb, a rainy window, a Galton board,
 a wind-up critter, a hydraulic press, a geode to crack, a swelling chord, stone skipping,
-a spirit level, velvet, knitting, a card riffle, orange peeling and cookie cutters.
+a spirit level, velvet, knitting, a card riffle, orange peeling, cookie cutters, origami,
+a pottery wheel, flip dots, a slinky, a split-flap board and a zen sand garden.
 Every toy has tuned haptics and sounds made in code. Settings has three themes (Neon, Kitten and
 Ocean), a musical key and scale that every toy's notes follow, Calm mode, reduced motion, and switches for sound and haptics.
 
@@ -33,6 +34,7 @@ Every toy is our own code. No code was copied from other projects. A few toys re
 - Sketch Song: drawing shapes that sing, after Chrome Music Lab's Kandinsky (Apache 2.0; idea only)
 - Powder Box: falling-sand toys like Sandspiel and The Powder Toy (idea only)
 - Chaos Pendulum: the classic double pendulum, with our own physics
+- Origami, Pottery Wheel, Flip Dots, Slinky, Split-Flap Board and Zen Sand Garden copy real objects, not other apps: paper folding, a potter's wheel, flip-disc bus signs, the falling-slinky effect, station departure boards and raked rock gardens
 - Galton Board, Geode, Swell and the other 2.2 toys follow our own research notes on what makes a fidget satisfying: a payoff you can see coming, sound and touch that land on the same frame, and slow, even strokes that feel best
 
 ## Updates

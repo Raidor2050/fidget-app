@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
-  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-2.3.apk",
-  "sha256": "2401cfaf22b42c8b250c3764a43cd6eeddccfddcea1bcec670ce9b847e533dde",
-  "notes": "A cleaner, premium set: 10 thinner toys retired (Ripples, Light Trails, Pads, Orbit, Pinwheel, Sand, Foggy Window, Rubber Band, Gears and Fader Bank), so 80 toys remain. Instructions now sit in a soft card under the top row and fade as soon as you start, so they never cover a button. Settings text fits beside its switches at every text size. The microphone permission is gone. Rainy Window ignores a resting finger."
+  "versionCode": 15,
+  "versionName": "2.4",
+  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-2.4.apk",
+  "sha256": "5ed07ea4ee330e311e48064a15794b5ee8f6826747f54727ec6a2eccbaacd809",
+  "notes": "Six new toys: Origami (fold paper, then unfold it to see your creases light up), Pottery Wheel (centre the clay, pull it tall, fire it), Flip Dots (drag to clack discs over), Slinky (lift it high and watch the bottom wait for the top), Split-Flap Board (a station board that riffles into kind messages) and Zen Sand Garden (rake grooves, rings around stones). Spinner and Hydraulic Press answer your touch faster, and Lava Lamp only buzzes while you touch it. 86 toys."
 }
