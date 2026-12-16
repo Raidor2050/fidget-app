@@ -13,6 +13,8 @@ Ocean), a musical key and scale that every toy's notes follow, Calm mode, reduce
 The home screen keeps your recent toys in a row, pinned favourites at the top and the rest
 grouped by type, with every musical toy together in a Music section that shows your key, and a Surprise me button in thumb reach. Each toy shows its gesture with a
 ghost finger the first time you open it, and every control works with TalkBack.
+Touch and tilt are steadied, so a resting finger or a phone lying still never sets a toy
+ticking, and Stickman only follows tilt and shake if you switch TILT on.
 
 No ads, no streaks, no accounts, no notifications.
 

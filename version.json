@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-1.7.apk",
-  "sha256": "2155019685e6e31a0ce3ffaf8ed4d58137521c8bc31398e0b51d40ae2fd876f9",
-  "notes": "A new Music section on the home screen that shows your key, with five new musical toys: Kalimba, Music Box, Wind Chimes, Beat Grid and Theremin. Stickman is smaller with rebuilt physics (joint limits, weight, momentum), spring pads, combos, flips and slow motion on big hits. Every toy was checked for haptics and smooth touch."
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-1.8.apk",
+  "sha256": "f1d589baa16e6c447736bea523b4be47b263365c3e0c3e26f8e4f9e18791c4ab",
+  "notes": "Stickman stays put when the phone moves: tilt and shake are off by default, with a TILT switch in the toy and in Settings. Calmer touch and tilt across all 43 toys: a resting finger or a phone lying still no longer sets anything ticking, shakes need a deliberate flick, and long haptic runs ease off so they never turn into a buzz."
 }
