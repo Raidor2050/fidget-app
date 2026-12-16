@@ -8,7 +8,7 @@ a pedal board, peel-off stickers, a padlock to crack by feel, a tape measure, fi
 glowing ink in water, a singing sand plate, paper marbling, a harmonograph, a kalimba, a music box,
 wind chimes, a beat grid, a theremin, frost ferns, a flock of starlings, a pressure washer,
 ferrofluid, glasses to fill, a tidy-up tray, silk cloth, kinetic sand, stamps, rubber bands,
-studio faders, a glow stick, a lava lamp, a paint mixer, colour sorting, ring stacking, magnet tiles, a laser harp, a handpan, drawings that sing, slime trails, growing coral, an abacus and popcorn, a chaos pendulum, a powder box, a kaleidoscope, velcro, pin art, a bead curtain, tuning forks, crumpled paper, constellations, honeycomb and a rainy window, a Galton board, a wind-up critter, a hydraulic press, a geode to crack, a swelling chord, stone skipping, a spirit level, velvet, knitting, a card riffle, orange peeling and cookie cutters.
+studio faders, a glow stick, a lava lamp, a paint mixer, colour sorting, ring stacking, magnet tiles, a laser harp, a handpan, drawings that sing, slime trails, growing coral, an abacus, popcorn, a chaos pendulum, a powder box, a kaleidoscope, velcro, pin art, a bead curtain, tuning forks, crumpled paper, constellations, honeycomb, a rainy window, a Galton board, a wind-up critter, a hydraulic press, a geode to crack, a swelling chord, stone skipping, a spirit level, velvet, knitting, a card riffle, orange peeling and cookie cutters.
 Every toy has tuned haptics and sounds made in code. Settings has three themes (Neon, Kitten and
 Ocean), a musical key and scale that every toy's notes follow, Calm mode, reduced motion, and switches for sound and haptics.
 
