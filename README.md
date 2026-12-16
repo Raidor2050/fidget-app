@@ -1,20 +1,24 @@
 # The fidget app by Raiyan
 
-An Android fidget app with 90 small toys: strings, a zipper, bubble wrap, a click dial,
-orbits, a switchboard, marbles, a spinner, ripples, jelly, a pinwheel, breathing, light trails,
-a pop board, a cradle, gears, slicing, a snow globe, pens, music pads, a bouncy ball, dice, a stickman to smack around (with an optional cartoon gore switch),
-falling sand, ice to crack, a foggy window to wipe, dominoes, soap bubbles, a mechanical keyboard,
-a pedal board, peel-off stickers, a padlock to crack by feel, a tape measure, fireworks,
-glowing ink in water, a singing sand plate, paper marbling, a harmonograph, a kalimba, a music box,
-wind chimes, a beat grid, a theremin, frost ferns, a flock of starlings, a pressure washer,
-ferrofluid, glasses to fill, a tidy-up tray, silk cloth, kinetic sand, stamps, rubber bands,
-studio faders, a glow stick, a lava lamp, a paint mixer, colour sorting, ring stacking, magnet tiles, a laser harp, a handpan, drawings that sing, slime trails, growing coral, an abacus, popcorn, a chaos pendulum, a powder box, a kaleidoscope, velcro, pin art, a bead curtain, tuning forks, crumpled paper, constellations, honeycomb, a rainy window, a Galton board, a wind-up critter, a hydraulic press, a geode to crack, a swelling chord, stone skipping, a spirit level, velvet, knitting, a card riffle, orange peeling and cookie cutters.
+An Android fidget app with 80 small toys: strings, a zipper, bubble wrap, a click dial,
+a switchboard, marbles, a spinner, jelly, breathing, a pop board, a cradle, slicing, a snow globe,
+pens, a bouncy ball, dice, a stickman to smack around (with an optional cartoon gore switch),
+ice to crack, dominoes, soap bubbles, a mechanical keyboard, a pedal board, peel-off stickers,
+a padlock to crack by feel, a tape measure, fireworks, glowing ink in water, a singing sand plate,
+paper marbling, a harmonograph, a kalimba, a music box, wind chimes, a beat grid, a theremin,
+frost ferns, a flock of starlings, a pressure washer, ferrofluid, glasses to fill, a tidy-up tray,
+silk cloth, kinetic sand, stamps, a glow stick, a lava lamp, a paint mixer, colour sorting,
+ring stacking, magnet tiles, a laser harp, a handpan, drawings that sing, slime trails, growing coral,
+an abacus, popcorn, a chaos pendulum, a powder box, a kaleidoscope, velcro, pin art, a bead curtain,
+tuning forks, crumpled paper, constellations, honeycomb, a rainy window, a Galton board,
+a wind-up critter, a hydraulic press, a geode to crack, a swelling chord, stone skipping,
+a spirit level, velvet, knitting, a card riffle, orange peeling and cookie cutters.
 Every toy has tuned haptics and sounds made in code. Settings has three themes (Neon, Kitten and
 Ocean), a musical key and scale that every toy's notes follow, Calm mode, reduced motion, and switches for sound and haptics.
 
 The home screen keeps your recent toys in a row, pinned favourites at the top and the rest
-grouped by type, with every musical toy together in a Music section that shows your key, and a Surprise me button in thumb reach. A toy opened by Surprise me has a Next button at the top right that jumps to another. A toy opened by Surprise me has a Next button at the top right that jumps to another. A toy opened by Surprise me has a Next button at the top right that jumps to another. Each toy shows its gesture with a
-ghost finger the first time you open it, and every control works with TalkBack.
+grouped by type, with every musical toy together in a Music section that shows your key, and a Surprise me button in thumb reach. A toy opened by Surprise me has a Next button at the top right that jumps to another. Each toy shows its gesture with a
+ghost finger the first time you open it, its instructions sit under the top row and fade once you start playing, and every control works with TalkBack.
 Touch and tilt are steadied, so a resting finger or a phone lying still never sets a toy
 ticking, and Stickman only follows tilt and shake if you switch TILT on.
 
