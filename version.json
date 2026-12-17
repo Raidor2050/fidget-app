@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
-  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-2.5.apk",
-  "sha256": "00a0a804bda7f581d4e2a080ee865450ec1d34a1ce2ef8457f9990d51dcac73c",
-  "notes": "A new section, Sacred geometry and cymatics, with 20 new toys: Flower of Life, Metatron's Cube, Vesica Piscis, Golden Spiral (zoom forever), Sunflower (find the golden angle), Nine Triangles, Platonic Solids, Merkaba (hold to ignite), Maurer Rose, Torus Flow, Moiré, Faraday Waves, Drum Skin, Ripple Tank, Harmonic Scope, Singing Bowl (rub the rim), Flame Tube, Cymascope, Harmonic String and Pendulum Wave. Sand Plate and Harmonograph moved into the new section. 106 toys."
+  "versionCode": 17,
+  "versionName": "2.6",
+  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-2.6.apk",
+  "sha256": "d0632a3d8975b24c418a686aa5bff0686d0cd5707efe4ce16df9fd80e4298302",
+  "notes": "New Particle physics and quantum section with 16 toys: Double Slit, Particle in a Box, Atom, Tunnelling, Spin, Qubit, Entangled Pair, Collider, Cloud Chamber, Quarks, Photoelectric Effect, Atom Builder, Half-Life, Uncertainty, Schrödinger's Cat and Quantum Walk. Long toy names now shrink to fit on narrow phones."
 }
