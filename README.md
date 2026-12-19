@@ -24,10 +24,15 @@ a particle in a box with locked energy levels, an atom that glows in hydrogen's 
 a spin sorter, a qubit on its sphere, an entangled pair, a collider, a cloud chamber, quarks on a string that won't
 let go, the photoelectric effect, an atom builder up to krypton, a half-life clock, the uncertainty principle,
 Schrödinger's cat and a quantum walk.
+Version 3.0 brings the Reel, a new home screen: every toy is a big animated card on an endless, fanned reel.
+Swipe or fling through it, pull the glowing tab on the right edge and let go to slingshot up to 12 toys ahead,
+swipe up or down to jump between sections, tap a section at the top, or slide along the scrub bar at the bottom.
+As cards pass, each one plays the next note of your key, and the landing resolves home on the root with a squash,
+a bloom of light and one firm click. The full grid of every toy is one tap away.
 Every toy has tuned haptics and sounds made in code. Settings has three themes (Neon, Kitten and
 Ocean), a musical key and scale that every toy's notes follow, Calm mode, reduced motion, and switches for sound and haptics.
 
-The home screen keeps your recent toys in a row, pinned favourites at the top and the rest
+The grid view keeps your recent toys in a row, pinned favourites at the top and the rest
 grouped by type, with every musical toy together in a Music section that shows your key, the pattern and wave toys in a Sacred geometry and cymatics section, the physics toys in a Particle physics and quantum section, and a Surprise me button in thumb reach. A toy opened by Surprise me has a Next button at the top right that jumps to another. Each toy shows its gesture with a
 ghost finger the first time you open it, its instructions sit under the top row and fade once you start playing, and every control works with TalkBack.
 Touch and tilt are steadied, so a resting finger or a phone lying still never sets a toy

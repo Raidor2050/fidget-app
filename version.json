@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
-  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-2.6.apk",
-  "sha256": "d0632a3d8975b24c418a686aa5bff0686d0cd5707efe4ce16df9fd80e4298302",
-  "notes": "New Particle physics and quantum section with 16 toys: Double Slit, Particle in a Box, Atom, Tunnelling, Spin, Qubit, Entangled Pair, Collider, Cloud Chamber, Quarks, Photoelectric Effect, Atom Builder, Half-Life, Uncertainty, Schrödinger's Cat and Quantum Walk. Long toy names now shrink to fit on narrow phones."
+  "versionCode": 18,
+  "versionName": "3.0",
+  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-3.0.apk",
+  "sha256": "1b9ac60b5099d588b9a5516d9bc7c9adec94be7528079d6db436800f6ae2970f",
+  "notes": "Version 3.0: the Reel, a new home screen. Every toy is a big animated card on an endless reel. Swipe or fling through it, pull the tab on the right edge to slingshot up to 12 toys ahead, swipe up or down for the next section, tap a section, or slide the scrub bar. Each passing card plays the next note of your key, and landing resolves home with a squash, a bloom and one firm click. The grid of every toy is one tap away."
 }
