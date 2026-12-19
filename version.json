@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "3.1",
-  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-3.1.apk",
-  "sha256": "73a10b9dfc669c77170e6d19dc27406db0d2394b7acbb34f571a304382f2d60e",
-  "notes": "Version 3.1: the Reel's scroll sound now plays short, varied tunes in your key, one soft note per card, instead of repeating the same few notes. Quick swipes carry a tune on; after a pause the next tune starts. The clicks at high speed are softer too."
+  "versionCode": 20,
+  "versionName": "3.2",
+  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-3.2.apk",
+  "sha256": "ac6aebcf63f81a7cc522c38d62a62c0b552b7945ebc1d6e158ae0d3e3fa23ae4",
+  "notes": "Version 3.2: landings on the Reel now end a different way each time, all in your key: a struck chord, a harp roll up or down, a little grace-note flick, a sparkle with its octave, or an open fifth, with the tune's next note on top. Every sixth landing or so still comes all the way home. Rainy Window also ignores a trembling finger better."
 }
