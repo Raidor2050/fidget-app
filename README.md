@@ -27,7 +27,7 @@ Schrödinger's cat and a quantum walk.
 Version 3.0 brings the Reel, a new home screen: every toy is a big animated card on an endless, fanned reel.
 Swipe or fling through it, pull the glowing tab on the right edge and let go to slingshot up to 12 toys ahead,
 swipe up or down to jump between sections, tap a section at the top, or slide along the scrub bar at the bottom.
-As cards pass, each one plays the next note of your key, and the landing resolves home on the root with a squash,
+As cards pass, they play short tunes in your key, a different one after each pause, and the landing resolves home on the root with a squash,
 a bloom of light and one firm click. The full grid of every toy is one tap away.
 Every toy has tuned haptics and sounds made in code. Settings has three themes (Neon, Kitten and
 Ocean), a musical key and scale that every toy's notes follow, Calm mode, reduced motion, and switches for sound and haptics.

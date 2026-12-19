@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "3.0",
-  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-3.0.apk",
-  "sha256": "1b9ac60b5099d588b9a5516d9bc7c9adec94be7528079d6db436800f6ae2970f",
-  "notes": "Version 3.0: the Reel, a new home screen. Every toy is a big animated card on an endless reel. Swipe or fling through it, pull the tab on the right edge to slingshot up to 12 toys ahead, swipe up or down for the next section, tap a section, or slide the scrub bar. Each passing card plays the next note of your key, and landing resolves home with a squash, a bloom and one firm click. The grid of every toy is one tap away."
+  "versionCode": 19,
+  "versionName": "3.1",
+  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-3.1.apk",
+  "sha256": "73a10b9dfc669c77170e6d19dc27406db0d2394b7acbb34f571a304382f2d60e",
+  "notes": "Version 3.1: the Reel's scroll sound now plays short, varied tunes in your key, one soft note per card, instead of repeating the same few notes. Quick swipes carry a tune on; after a pause the next tune starts. The clicks at high speed are softer too."
 }
