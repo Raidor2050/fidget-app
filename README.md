@@ -1,6 +1,6 @@
 # The fidget app by Raiyan
 
-An Android fidget app with 122 small toys: strings, a zipper, bubble wrap, a click dial,
+An Android fidget app with 134 small toys: strings, a zipper, bubble wrap, a click dial,
 a switchboard, marbles, a spinner, jelly, breathing, a pop board, a cradle, slicing, a snow globe,
 pens, a bouncy ball, dice, a stickman to smack around (with an optional cartoon gore switch),
 ice to crack, dominoes, soap bubbles, a mechanical keyboard, a pedal board, peel-off stickers,
@@ -24,6 +24,10 @@ a particle in a box with locked energy levels, an atom that glows in hydrogen's 
 a spin sorter, a qubit on its sphere, an entangled pair, a collider, a cloud chamber, quarks on a string that won't
 let go, the photoelectric effect, an atom builder up to krypton, a half-life clock, the uncertainty principle,
 Schrödinger's cat and a quantum walk.
+Version 3.3 adds 12 more: a spinning coin that whirs faster and faster as it settles, a gear train whose marks line up
+every fifth turn, a jar of fireflies that fall into step when you rest a finger on it, a plasma globe, a toaster that
+pops, a gumball crank, a tally counter that rolls over, a typewriter that dings, a snowball to roll and stack into a
+snowman, water drops that skate on a hot pan, cotton candy to stir up and a tear-off pad of kind notes.
 Version 3.0 brings the Reel, a new home screen: every toy is a big animated card on an endless, fanned reel.
 Swipe or fling through it, pull the glowing tab on the right edge and let go to slingshot up to 12 toys ahead,
 swipe up or down to jump between sections, tap a section at the top, or slide along the scrub bar at the bottom.
