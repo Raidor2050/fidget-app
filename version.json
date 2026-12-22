@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "3.3",
-  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-3.3.apk",
-  "sha256": "9d6f466f0c9a4111887b5e3bc76f3de4e830bc22035bc9a08184c65aa3b572ba",
-  "notes": "Version 3.3: 12 new toys, 134 in all. Spinning Coin, Gear Train, Firefly Jar, Plasma Globe, Toaster, Gumball Crank, Tally Counter, Typewriter, Snowball, Hot Pan, Cotton Candy and Tear-off Pad."
+  "versionCode": 22,
+  "versionName": "3.4",
+  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-3.4.apk",
+  "sha256": "abf790c79c70ca5b7ece4cab7bd0c84a76382a08c1c9fc79e5674e88d3d37e44",
+  "notes": "Version 3.4: a search bar on the home screen; Digital Rain, a new toy with gravity and a 3D view that follows your head; five researched breathing techniques in Breathe; a What's going on note behind every toy's ? button; and every toy now builds to a peak as you play."
 }

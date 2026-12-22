@@ -1,6 +1,6 @@
 # The fidget app by Raiyan
 
-An Android fidget app with 134 small toys: strings, a zipper, bubble wrap, a click dial,
+An Android fidget app with 135 small toys: strings, a zipper, bubble wrap, a click dial,
 a switchboard, marbles, a spinner, jelly, breathing, a pop board, a cradle, slicing, a snow globe,
 pens, a bouncy ball, dice, a stickman to smack around (with an optional cartoon gore switch),
 ice to crack, dominoes, soap bubbles, a mechanical keyboard, a pedal board, peel-off stickers,
@@ -33,6 +33,20 @@ Swipe or fling through it, pull the glowing tab on the right edge and let go to 
 swipe up or down to jump between sections, tap a section at the top, or slide along the scrub bar at the bottom.
 As cards pass, they play short tunes in your key, a different one after each pause, and each landing ends a different way (a chord, a harp roll, a flick or a sparkle, now and then coming home to the root) with a squash,
 a bloom of light and one firm click. The full grid of every toy is one tap away.
+Version 3.4 adds a search bar to the top of the Reel and the grid. Type part of a name, a section or what a toy does,
+and the list narrows as you type, even with a letter missed. Tap a result and the Reel flies straight to that card;
+in the grid, the toy opens.
+Version 3.4 also adds Digital Rain: streams of glowing characters that part around your finger, with eight
+character styles, a Gravity switch that makes the rain fall toward the real ground as you tilt the phone, and a
+3D view where the front camera follows your head so the rain sits in a deep box behind the glass (a second press
+adds red and cyan for 3D glasses). The camera runs only while 3D is on, asks first, and every frame is looked at on
+the phone and thrown away. Breathe now offers five techniques, each from published research: the physiological
+sigh, box breathing, 4-7-8, resonance breathing and a longer out-breath. And every toy's ? button now opens a short
+"What's going on" note: the science, maths or music behind it, or the study it leans on.
+Every toy now builds to a peak while you play: light rises up the edges and a soft bell climbs the scale with each
+step, then the toy peaks with a burst of light from your finger, a chord that lands home, and a firm click you can
+feel. Each peak takes a little longer than the last, the charge fades if you stop, and nothing happens without a touch.
+Toys with a finale of their own, like the fireworks or the dominoes, keep theirs. Breathe stays calm and never peaks.
 Every toy has tuned haptics and sounds made in code. Settings has three themes (Neon, Kitten and
 Ocean), a musical key and scale that every toy's notes follow, Calm mode, reduced motion, and switches for sound and haptics.
 
