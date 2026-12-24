@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "3.4",
-  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-3.4.apk",
-  "sha256": "abf790c79c70ca5b7ece4cab7bd0c84a76382a08c1c9fc79e5674e88d3d37e44",
-  "notes": "Version 3.4: a search bar on the home screen; Digital Rain, a new toy with gravity and a 3D view that follows your head; five researched breathing techniques in Breathe; a What's going on note behind every toy's ? button; and every toy now builds to a peak as you play."
+  "versionCode": 23,
+  "versionName": "3.5",
+  "apk": "https://raw.githubusercontent.com/Raidor2050/fidget-app/main/apk/fidget-by-raiyan-3.5.apk",
+  "sha256": "30afe471a1d3b8b4419e6b976999d98e07add159521241695a373aa734906dba",
+  "notes": "Version 3.5: Sand Plate, Cymascope and Faraday Waves are now one toy, Cymatics, with sand, water and a shaken dish. Find all 23 figures for the finale. Your pins and recents move across."
 }

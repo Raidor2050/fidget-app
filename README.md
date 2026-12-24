@@ -1,10 +1,10 @@
 # The fidget app by Raiyan
 
-An Android fidget app with 135 small toys: strings, a zipper, bubble wrap, a click dial,
+An Android fidget app with 133 small toys: strings, a zipper, bubble wrap, a click dial,
 a switchboard, marbles, a spinner, jelly, breathing, a pop board, a cradle, slicing, a snow globe,
 pens, a bouncy ball, dice, a stickman to smack around (with an optional cartoon gore switch),
 ice to crack, dominoes, soap bubbles, a mechanical keyboard, a pedal board, peel-off stickers,
-a padlock to crack by feel, a tape measure, fireworks, glowing ink in water, a singing sand plate,
+a padlock to crack by feel, a tape measure, fireworks, glowing ink in water, cymatics (sand, water and a shaken dish),
 paper marbling, a harmonograph, a kalimba, a music box, wind chimes, a beat grid, a theremin,
 frost ferns, a flock of starlings, a pressure washer, ferrofluid, glasses to fill, a tidy-up tray,
 silk cloth, kinetic sand, stamps, a glow stick, a lava lamp, a paint mixer, colour sorting,
@@ -14,11 +14,11 @@ tuning forks, crumpled paper, constellations, honeycomb, a rainy window, a Galto
 a wind-up critter, a hydraulic press, a geode to crack, a swelling chord, stone skipping,
 a spirit level, velvet, knitting, a card riffle, orange peeling, cookie cutters, origami,
 a pottery wheel, flip dots, a slinky, a split-flap board and a zen sand garden.
-A Sacred geometry and cymatics section adds 20 more: the Flower of Life, Metatron's Cube, a vesica piscis,
+A Sacred geometry and cymatics section adds 18 more: the Flower of Life, Metatron's Cube, a vesica piscis,
 an endless golden spiral, a sunflower that finds the golden angle, nine interlocking triangles, the Platonic
-solids, a spinning merkaba, Maurer roses, a torus of light, moiré rings, Faraday waves, a drum skin's hidden
-shapes, a ripple tank, a harmonic scope, a singing bowl, a flame tube, a cymascope, a harmonic string and a
-pendulum wave, with the sand plate and harmonograph moved in beside them.
+solids, a spinning merkaba, Maurer roses, a torus of light, moiré rings, a drum skin's hidden
+shapes, a ripple tank, a harmonic scope, a singing bowl, a flame tube, a harmonic string and a
+pendulum wave, with Cymatics and the harmonograph moved in beside them.
 A Particle physics and quantum section adds 16 more: a double slit that builds fringes one electron at a time,
 a particle in a box with locked energy levels, an atom that glows in hydrogen's true colours, tunnelling through a wall,
 a spin sorter, a qubit on its sphere, an entangled pair, a collider, a cloud chamber, quarks on a string that won't
@@ -47,6 +47,9 @@ Every toy now builds to a peak while you play: light rises up the edges and a so
 step, then the toy peaks with a burst of light from your finger, a chord that lands home, and a firm click you can
 feel. Each peak takes a little longer than the last, the charge fades if you stop, and nothing happens without a touch.
 Toys with a finale of their own, like the fireworks or the dominoes, keep theirs. Breathe stays calm and never peaks.
+Version 3.5 folds Sand Plate, Cymascope and Faraday Waves into one toy, Cymatics: sound you can see on a sand
+plate, in a dish of water and in a shaken dish. Its 23 figures ring a step higher each time you find a new one,
+finishing a surface lands a chord, and finding all 23 is the finale. Pins and recents move across by themselves.
 Every toy has tuned haptics and sounds made in code. Settings has three themes (Neon, Kitten and
 Ocean), a musical key and scale that every toy's notes follow, Calm mode, reduced motion, and switches for sound and haptics.
 
